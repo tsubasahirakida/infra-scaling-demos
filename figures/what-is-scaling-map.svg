@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1350" viewBox="0 0 800 1350" font-family="Hiragino Sans, Noto Sans JP, sans-serif" text-anchor="middle" fill="#111">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="800" height="1350" fill="#fff"/>
+<text x="400" y="58" font-size="36" font-weight="700" fill="#111" text-anchor="middle">本の地図：どこを何章で扱うか</text>
+<rect x="280" y="85" width="240" height="66" rx="14" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="400" y="130" font-size="34" font-weight="700" fill="#111" text-anchor="middle">利用者</text>
+<path d="M400 151V188" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<rect x="180" y="190" width="440" height="76" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="330" y="240" font-size="34" font-weight="700" fill="#111" text-anchor="middle">CDN</text>
+<rect x="475.0" y="205" width="90" height="46" rx="23" fill="#1e3a8a"/>
+<text x="520" y="239" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">12章</text>
+<path d="M400 266V303" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<rect x="110" y="305" width="580" height="76" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="330" y="355" font-size="34" font-weight="700" fill="#111" text-anchor="middle">ロードバランサー</text>
+<rect x="576.0" y="320" width="68" height="46" rx="23" fill="#1e3a8a"/>
+<text x="610" y="354" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">8章</text>
+<path d="M400 381V418" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<rect x="30" y="420" width="740" height="270" rx="14" fill="#eff6ff" stroke="#334155" stroke-width="3"/>
+<text x="400" y="466" font-size="34" font-weight="700" fill="#111" text-anchor="middle">アプリ（複数台）</text>
+<rect x="60" y="488" width="220" height="56" rx="14" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="170" y="526" font-size="30" font-weight="400" fill="#111" text-anchor="middle">アプリ 1</text>
+<rect x="290" y="488" width="220" height="56" rx="14" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="400" y="526" font-size="30" font-weight="400" fill="#111" text-anchor="middle">アプリ 2</text>
+<rect x="520" y="488" width="220" height="56" rx="14" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="630" y="526" font-size="30" font-weight="400" fill="#111" text-anchor="middle">アプリ 3</text>
+<text x="120" y="584" font-size="30" font-weight="400" fill="#111" text-anchor="start">1台を大きくする</text>
+<text x="690" y="584" font-size="30" font-weight="700" fill="#1e3a8a" text-anchor="end">6章</text>
+<text x="120" y="624" font-size="30" font-weight="400" fill="#111" text-anchor="start">どの台でも同じに動く</text>
+<text x="690" y="624" font-size="30" font-weight="700" fill="#1e3a8a" text-anchor="end">7章</text>
+<text x="120" y="664" font-size="30" font-weight="400" fill="#111" text-anchor="start">台数を自動で増減</text>
+<text x="690" y="664" font-size="30" font-weight="700" fill="#1e3a8a" text-anchor="end">10章</text>
+<path d="M145 690V758" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<path d="M400 690V758" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<path d="M655 690V758" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<rect x="30" y="760" width="230" height="150" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="145" y="806" font-size="30" font-weight="700" fill="#111" text-anchor="middle">キャッシュ</text>
+<rect x="100.0" y="842" width="90" height="46" rx="23" fill="#1e3a8a"/>
+<text x="145" y="876" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">11章</text>
+<rect x="285" y="760" width="230" height="150" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="400" y="806" font-size="30" font-weight="700" fill="#111" text-anchor="middle">接続プール</text>
+<rect x="366.0" y="842" width="68" height="46" rx="23" fill="#1e3a8a"/>
+<text x="400" y="876" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">9章</text>
+<rect x="540" y="760" width="230" height="150" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="655" y="803" font-size="30" font-weight="700" fill="#111" text-anchor="middle">キューと</text>
+<text x="655" y="839" font-size="30" font-weight="700" fill="#111" text-anchor="middle">ワーカー</text>
+<rect x="610.0" y="854" width="90" height="46" rx="23" fill="#1e3a8a"/>
+<text x="655" y="888" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">13章</text>
+<path d="M400 910V968" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<path d="M655 910V940H450V968" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)"/>
+<rect x="70" y="970" width="420" height="150" rx="14" fill="#fefce8" stroke="#334155" stroke-width="3"/>
+<text x="280" y="1018" font-size="34" font-weight="700" fill="#111" text-anchor="middle">DB（primary）</text>
+<text x="280" y="1063" font-size="30" font-weight="400" fill="#111" text-anchor="middle">SQL を直す 5章</text>
+<text x="280" y="1103" font-size="30" font-weight="400" fill="#111" text-anchor="middle">分割する 15章</text>
+<rect x="580" y="970" width="190" height="150" rx="14" fill="#fefce8" stroke="#334155" stroke-width="3"/>
+<text x="675" y="1014" font-size="32" font-weight="700" fill="#111" text-anchor="middle">レプリカ</text>
+<text x="675" y="1052" font-size="28" font-weight="400" fill="#111" text-anchor="middle">読み取り用</text>
+<rect x="633" y="1066" width="84" height="46" rx="23" fill="#1e3a8a"/>
+<text x="675" y="1100" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">14章</text>
+<text x="535" y="1030" font-size="30" font-weight="400" fill="#111" text-anchor="middle">複製</text>
+<path d="M490 1045H578" fill="none" stroke="#333" stroke-width="4" marker-end="url(#a)" stroke-dasharray="10 8"/>
+<path d="M30 1150H770" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="1193" font-size="30" font-weight="700" fill="#111" text-anchor="start">全体にかかわる章</text>
+<text x="30" y="1240" font-size="30" font-weight="400" fill="#111" text-anchor="start">目標を決める 2章</text>
+<text x="420" y="1240" font-size="30" font-weight="400" fill="#111" text-anchor="start">限界を測る 3章</text>
+<text x="30" y="1282" font-size="30" font-weight="400" fill="#111" text-anchor="start">詰まりを見つける 4章</text>
+<text x="420" y="1282" font-size="30" font-weight="400" fill="#111" text-anchor="start">限界を超えたら 16章</text>
+<text x="30" y="1324" font-size="30" font-weight="400" fill="#111" text-anchor="start">AZ が落ちたら 17章</text>
+<text x="420" y="1324" font-size="30" font-weight="400" fill="#111" text-anchor="start">構成と費用 18章</text>
+</svg>
