@@ -1,0 +1,17 @@
+採用しなかった計測のうち、失敗が多かった回の記録（2026-12-24）。
+元の results/ のファイルは後で消したため、実行時の端末の出力から書き写したもの。原因は分かっていない。
+
+[1] 1回目の全体の計測（23:07〜23:15 JST ごろ。失敗の内訳を数える前の k6/orders.js）
+  none-3（SIGTERM を受ける処理なし、POST）
+    requests 1501, failed 75, dropped 0, max 415ms
+  この後、内訳（500番台、返事なし）を数えるように直して、全部を測り直した。
+
+[2] 2回目の全体の計測（23:18〜23:30 JST ごろ）
+  immediate-get-3（すぐ終了、GET）
+    requests 1501, failed 205 (5xx 205, no response 0), dropped 0, max 951ms
+    nginx のエラーに "no live upstreams while connecting to upstream" (23:27:18 JST) があった。
+  5通りを全部測り直した。
+
+[追加の確認] すぐ終了（GET）を6回: 失敗は 0, 0, 0, 0, 0, 0 件。
+
+[その後の全体の計測2回] none（POST）は 5, 5, 5 件と 5, 5, 5 件。

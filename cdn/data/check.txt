@@ -1,0 +1,15 @@
+== 公開の一覧：100人が1回ずつ見て、アプリに届いた回数
+key-cookie : 100回
+all        : 100回
+fixed      : 1回
+
+== キーにクエリがない：books の直後に food を見る
+key-missing: {"category":"books","items":["設計の本","運用の本"]} (HIT)
+fixed      : {"category":"food","items":["りんご","みかん"]} (MISS)
+
+== 個人の応答：alice の直後に bob が /me を開く
+設定 all     ヘッダー off : bob への応答 {"user":"alice"} (HIT)
+設定 all     ヘッダー on  : bob への応答 {"user":"bob"} (MISS)
+設定 ignore  ヘッダー on  : bob への応答 {"user":"alice"} (HIT)
+設定 fixed   ヘッダー off : bob への応答 {"user":"bob"} (-)
+設定 fixed   ヘッダー on  : bob への応答 {"user":"bob"} (-)

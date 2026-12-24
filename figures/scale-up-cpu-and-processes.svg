@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1030" viewBox="0 0 800 1030" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#fed7aa"/><rect width="6" height="14" fill="#c2410c"/></pattern></defs>
+<rect width="800" height="1030" fill="#fff"/>
+<text x="400" y="56" font-size="28" fill="#111" font-weight="700" text-anchor="middle" style="font-size:36px">毎秒返せた件数（req/s）</text>
+<text x="40" y="130" font-size="28" fill="#111" font-weight="700">似た商品（アプリの CPU を使う）</text>
+<text x="40" y="182" font-size="28" fill="#111" >CPU 0.5・1プロセス</text>
+<rect x="40" y="194" width="126.74200000000002" height="40" fill="#1e3a8a"/>
+<line x1="165.44" x2="167.96" y1="214" y2="214" stroke="#111" stroke-width="5"/>
+<text x="181.96" y="224" font-size="28" fill="#111" font-weight="700">91</text>
+<text x="40" y="282" font-size="28" fill="#111" >CPU 1.0・1プロセス</text>
+<rect x="40" y="294" width="267.82" height="40" fill="#1e3a8a"/>
+<line x1="305.86" x2="309.22" y1="314" y2="314" stroke="#111" stroke-width="5"/>
+<text x="323.22" y="324" font-size="28" fill="#111" font-weight="700">191</text>
+<text x="40" y="382" font-size="28" fill="#111" >CPU 2.0・1プロセス</text>
+<rect x="40" y="394" width="277.942" height="40" fill="#1e3a8a"/>
+<line x1="316.318" x2="323.36" y1="414" y2="414" stroke="#111" stroke-width="5"/>
+<text x="337.36" y="424" font-size="28" fill="#111" font-weight="700">199</text>
+<text x="40" y="482" font-size="28" fill="#111" >CPU 2.0・2プロセス</text>
+<rect x="40" y="494" width="457.842" height="40" fill="url(#h)"/>
+<line x1="497.52000000000004" x2="502.51800000000003" y1="514" y2="514" stroke="#111" stroke-width="5"/>
+<text x="516.518" y="524" font-size="28" fill="#111" font-weight="700">327</text>
+<text x="40" y="620" font-size="28" fill="#111" font-weight="700">商品一覧（DB も使う）</text>
+<text x="40" y="672" font-size="28" fill="#111" >CPU 0.5・1プロセス</text>
+<rect x="40" y="684" width="261.87466666666666" height="40" fill="#1e3a8a"/>
+<line x1="286.78266666666667" x2="310.34653333333335" y1="704" y2="704" stroke="#111" stroke-width="5"/>
+<text x="324.34653333333335" y="714" font-size="28" fill="#111" font-weight="700">2,806</text>
+<text x="40" y="772" font-size="28" fill="#111" >CPU 1.0・1プロセス</text>
+<rect x="40" y="784" width="450.5788" height="40" fill="#1e3a8a"/>
+<line x1="486.4198666666667" x2="495.196" y1="804" y2="804" stroke="#111" stroke-width="5"/>
+<text x="509.196" y="814" font-size="28" fill="#111" font-weight="700">4,828</text>
+<text x="40" y="872" font-size="28" fill="#111" >CPU 2.0・2プロセス</text>
+<rect x="40" y="884" width="416.6026666666667" height="40" fill="url(#h)"/>
+<line x1="456.4841333333333" x2="461.3972" y1="904" y2="904" stroke="#111" stroke-width="5"/>
+<text x="475.3972" y="914" font-size="28" fill="#111" font-weight="700">4,464</text>
+<text x="40" y="990" font-size="28" fill="#111" style="font-size:24px">中央の値。棒の先の黒い線は3回の最小〜最大</text>
+</svg>

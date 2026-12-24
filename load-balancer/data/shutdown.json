@@ -1,0 +1,162 @@
+[
+  {
+    "name": "none",
+    "runs": [
+      {
+        "requests": 1501,
+        "failed": 5,
+        "serverErrors": 5,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 282,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 5,
+        "serverErrors": 5,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 252,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 5,
+        "serverErrors": 5,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 255,
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "name": "immediate",
+    "runs": [
+      {
+        "requests": 1500,
+        "failed": 6,
+        "serverErrors": 6,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 247,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 5,
+        "serverErrors": 5,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 319,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 5,
+        "serverErrors": 5,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 255,
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "name": "immediate-get",
+    "runs": [
+      {
+        "requests": 1500,
+        "failed": 0,
+        "serverErrors": 0,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 370,
+        "retried": 5
+      },
+      {
+        "requests": 1501,
+        "failed": 0,
+        "serverErrors": 0,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 379,
+        "retried": 5
+      },
+      {
+        "requests": 1501,
+        "failed": 0,
+        "serverErrors": 0,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 377,
+        "retried": 5
+      }
+    ]
+  },
+  {
+    "name": "graceful",
+    "runs": [
+      {
+        "requests": 1501,
+        "failed": 0,
+        "serverErrors": 0,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 408,
+        "retried": 1
+      },
+      {
+        "requests": 1501,
+        "failed": 0,
+        "serverErrors": 0,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 248,
+        "retried": 1
+      },
+      {
+        "requests": 1500,
+        "failed": 1,
+        "serverErrors": 1,
+        "noResponse": 0,
+        "dropped": 0,
+        "maxMs": 527,
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "name": "deregister",
+    "runs": [
+      {
+        "requests": 1501,
+        "failed": 1,
+        "serverErrors": 0,
+        "noResponse": 1,
+        "dropped": 0,
+        "maxMs": 247,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 2,
+        "serverErrors": 0,
+        "noResponse": 2,
+        "dropped": 0,
+        "maxMs": 291,
+        "retried": 0
+      },
+      {
+        "requests": 1501,
+        "failed": 1,
+        "serverErrors": 0,
+        "noResponse": 1,
+        "dropped": 0,
+        "maxMs": 251,
+        "retried": 0
+      }
+    ]
+  }
+]

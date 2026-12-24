@@ -1,0 +1,34 @@
+{
+  "checkedOn": "2026-12-25",
+  "region": "ap-northeast-1",
+  "currency": "USD",
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/<offer>/current/ap-northeast-1/index.csv",
+  "publicationDates": {
+    "AmazonECS": "2026-12-10",
+    "AmazonRDS": "2026-12-18",
+    "AWSELB": "2026-12-10",
+    "AmazonVPC": "2026-12-14",
+    "AmazonEC2": "2026-12-24",
+    "AmazonElastiCache": "2026-12-10",
+    "AWSQueueService": "2026-12-10"
+  },
+  "unit": {
+    "fargateVcpuHour": { "offer": "AmazonECS", "usageType": "APN1-Fargate-vCPU-Hours:perCPU", "price": 0.05056 },
+    "fargateGbHour": { "offer": "AmazonECS", "usageType": "APN1-Fargate-GB-Hours", "price": 0.00553 },
+    "albHour": { "offer": "AWSELB", "usageType": "APN1-LoadBalancerUsage", "price": 0.0243 },
+    "lcuHour": { "offer": "AWSELB", "usageType": "APN1-LCUUsage", "price": 0.008 },
+    "natAzHour": { "offer": "AmazonEC2", "usageType": "APN1-NatGateway-Hours", "price": 0.062 },
+    "publicIpv4Hour": { "offer": "AmazonVPC", "usageType": "APN1-PublicIPv4:InUseAddress", "price": 0.005 },
+    "rdsT4gMicroSingleHour": { "offer": "AmazonRDS", "usageType": "APN1-InstanceUsage:db.t4g.micro", "price": 0.025 },
+    "rdsT4gMicroMultiHour": { "offer": "AmazonRDS", "usageType": "APN1-Multi-AZUsage:db.t4g.micro", "price": 0.05 },
+    "rdsT4gMediumMultiHour": { "offer": "AmazonRDS", "usageType": "APN1-Multi-AZUsage:db.t4g.medium", "price": 0.202 },
+    "rdsR8gLargeSingleHour": { "offer": "AmazonRDS", "usageType": "APN1-InstanceUsage:db.r8g.large", "price": 0.287 },
+    "rdsR8gLargeMultiHour": { "offer": "AmazonRDS", "usageType": "APN1-Multi-AZUsage:db.r8g.large", "price": 0.574 },
+    "rdsGp3SingleGbMonth": { "offer": "AmazonRDS", "usageType": "APN1-RDS:GP3-Storage", "price": 0.138 },
+    "rdsGp3MultiGbMonth": { "offer": "AmazonRDS", "usageType": "APN1-RDS:Multi-AZ-GP3-Storage", "price": 0.276 },
+    "rdsProxyVcpuHour": { "offer": "AmazonRDS", "usageType": "APN1-RDS:ProxyUsage", "price": 0.018 },
+    "valkeyT4gMicroHour": { "offer": "AmazonElastiCache", "usageType": "APN1-NodeUsage:cache.t4g.micro", "price": 0.02 },
+    "valkeyT4gSmallHour": { "offer": "AmazonElastiCache", "usageType": "APN1-NodeUsage:cache.t4g.small", "price": 0.0392 },
+    "sqsMillionRequests": { "offer": "AWSQueueService", "usageType": "APN1-Requests-Tier1", "price": 0.4 }
+  }
+}

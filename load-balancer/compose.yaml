@@ -1,0 +1,65 @@
+name: load-balancer
+
+x-app: &app
+  build: .
+  image: load-balancer-app
+  cpus: 0.5
+  environment:
+    DATABASE_URL: postgres://shop:shop@db:5432/shop
+    # SIGTERM を受けたときの動き：none / immediate / graceful
+    SHUTDOWN: ${SHUTDOWN:-graceful}
+    # 知らせてから、サーバーを閉じ始めるまでの時間
+    DRAIN_DELAY_MS: ${DRAIN_DELAY_MS:-5000}
+  # 止めるときに待つ時間。過ぎると強制終了（10秒は初期値）
+  stop_grace_period: 10s
+  depends_on:
+    db:
+      condition: service_healthy
+  healthcheck:
+    test:
+      - CMD
+      - node
+      - -e
+      - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+    interval: 2s
+    retries: 30
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  app1:
+    <<: *app
+    cpuset: '1'
+
+  app2:
+    <<: *app
+    cpuset: '2'
+
+  lb:
+    image: nginx:1.30.9
+    cpus: 0.5
+    cpuset: '3'
+    volumes:
+      - ./nginx.conf:/nginx.conf:ro
+    # 台を外す試験で書き換えるので、コンテナの中にコピーして使う
+    command: sh -c "cp /nginx.conf /etc/nginx/nginx.conf && exec nginx -g 'daemon off;'"
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      app1:
+        condition: service_healthy
+      app2:
+        condition: service_healthy

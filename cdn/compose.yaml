@@ -1,0 +1,31 @@
+name: cdn
+
+services:
+  app:
+    build: .
+    cpus: 0.25
+    environment:
+      # on にすると、個人の応答に private, no-store を付ける
+      PRIVATE_HEADERS: ${PRIVATE_HEADERS:-on}
+    ports:
+      - '127.0.0.1:18082:8080'
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 30
+
+  # CDN の代わり。CloudFront の動きそのものではない
+  cdn:
+    image: nginx:1.30.9
+    cpus: 0.25
+    ports:
+      - '127.0.0.1:18081:8080'
+    volumes:
+      - ./nginx/${NGINX_CONF:-fixed}.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      app:
+        condition: service_healthy

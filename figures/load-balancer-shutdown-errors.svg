@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="725" viewBox="0 0 800 725" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<rect width="800" height="725" fill="#fff"/>
+<text x="400" y="56" font-size="28" fill="#111" font-weight="700" text-anchor="middle" style="font-size:36px">入れ替え中に失敗した件数（中央の値）</text>
+<text x="40" y="130" font-size="28" fill="#111" font-weight="700">1. SIGTERM を受ける処理なし（POST）</text>
+<rect x="40" y="146" width="450" height="40" fill="#1e3a8a"/>
+<text x="506" y="176" font-size="28" fill="#111" >5件（3回：5、5、5）</text>
+<text x="40" y="245" font-size="28" fill="#111" font-weight="700">2. すぐ終了する（POST）</text>
+<rect x="40" y="261" width="450" height="40" fill="#1e3a8a"/>
+<text x="506" y="291" font-size="28" fill="#111" >5件（3回：6、5、5）</text>
+<text x="40" y="360" font-size="28" fill="#111" font-weight="700">3. すぐ終了する（GET）</text>
+<rect x="40" y="376" width="4" height="40" fill="#1e3a8a"/>
+<text x="60" y="406" font-size="28" fill="#111" >0件（3回：0、0、0）</text>
+<text x="40" y="475" font-size="28" fill="#111" font-weight="700">4. アプリで順に止める（POST）</text>
+<rect x="40" y="491" width="4" height="40" fill="#1e3a8a"/>
+<text x="60" y="521" font-size="28" fill="#111" >0件（3回：0、0、1）</text>
+<text x="40" y="590" font-size="28" fill="#111" font-weight="700">5. 先に振り分けから外す（POST）</text>
+<rect x="40" y="606" width="90" height="40" fill="#1e3a8a"/>
+<text x="146" y="636" font-size="28" fill="#111" >1件（3回：1、2、1）</text>
+<text x="40" y="705" font-size="28" fill="#111" style="font-size:24px">毎秒50件を30秒送る間に、2台のうち1台を止めて起動し直した</text>
+</svg>

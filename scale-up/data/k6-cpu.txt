@@ -1,0 +1,18 @@
+# 商品一覧の試験中に ps で見た k6 の CPU %（1、2回目。8コアの PC で、100% が1コア分）
+list-cpu0.5-p1-1 38.6
+list-cpu0.5-p1-1 45.7
+list-cpu0.5-p1-1 63.5
+list-cpu1.0-p1-1 99.0
+list-cpu1.0-p1-1 95.5
+list-cpu1.0-p1-1 97.8
+list-cpu1.0-p1-1 101.0
+list-cpu2.0-p2-1 101.5
+list-cpu2.0-p2-1 96.6
+list-cpu2.0-p2-1 94.6
+list-cpu2.0-p2-1 96.0
+list-cpu0.5-p1-2 51.2
+list-cpu0.5-p1-2 55.6
+list-cpu0.5-p1-2 65.2
+list-cpu1.0-p1-2 94.2
+list-cpu1.0-p1-2 106.1
+list-cpu1.0-p1-2 90.9

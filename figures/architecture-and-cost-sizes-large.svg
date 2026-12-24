@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1130" viewBox="0 0 800 1130" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="28" fill="#111">
+<rect width="800" height="1130" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<text x="30" y="44" font-weight="700">大：約1,459ドル/月</text>
+<rect x="250" y="70" width="300" height="56" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="400" y="108" text-anchor="middle" >ALB</text>
+<rect x="20" y="170" width="240" height="650" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="34" y="206" font-weight="700">AZ-a</text>
+<rect x="280" y="170" width="240" height="650" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="294" y="206" font-weight="700">AZ-c</text>
+<rect x="540" y="170" width="240" height="650" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="766" y="206" text-anchor="end" font-weight="700">AZ-d</text>
+<path d="M300 126L140 219" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/><rect x="35" y="222" width="210" height="80" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="140" y="272" text-anchor="middle" >アプリ 2台</text><path d="M140 302L260 367" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M400 126L400 219" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/><rect x="295" y="222" width="210" height="80" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="400" y="272" text-anchor="middle" >アプリ 2台</text><path d="M400 302L400 367" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M500 126L660 219" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/><rect x="555" y="222" width="210" height="80" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="660" y="272" text-anchor="middle" >アプリ 2台</text><path d="M660 302L540 367" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="60" y="370" width="680" height="70" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="400" y="415" text-anchor="middle" >RDS Proxy（接続を共有）</text>
+<rect x="35" y="530" width="210" height="100" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="140" y="573" text-anchor="middle" >DB</text><text x="140" y="607" text-anchor="middle" >primary</text>
+<rect x="295" y="530" width="210" height="100" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="400" y="590" text-anchor="middle" >DB 予備</text>
+<path d="M140 440L140 527" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M245 580L292 580" stroke="#111" stroke-width="3" stroke-dasharray="8 8" fill="none" marker-end="url(#arrow)"/>
+<rect x="295" y="690" width="210" height="100" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="400" y="750" text-anchor="middle" >レプリカ1</text>
+<rect x="555" y="690" width="210" height="100" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="660" y="750" text-anchor="middle" >レプリカ2</text>
+<path d="M80 630V855H660V793" stroke="#111" stroke-width="3" stroke-dasharray="8 8" fill="none" marker-end="url(#arrow)"/>
+<path d="M400 855V793" stroke="#111" stroke-width="3" stroke-dasharray="8 8" fill="none" marker-end="url(#arrow)"/>
+<rect x="60" y="900" width="330" height="70" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="225" y="945" text-anchor="middle" >Valkey（2台）</text>
+<rect x="410" y="900" width="330" height="70" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="575" y="945" text-anchor="middle" >SQS</text>
+<text x="400" y="1020" text-anchor="middle" >読み取りはアプリからレプリカへも送る</text>
+<text x="400" y="1064" text-anchor="middle" >実線は通信、点線は複製。NAT などは省略</text>
+<text x="400" y="1108" text-anchor="middle" >負荷制限はアプリの中に入れる</text>
+</svg>

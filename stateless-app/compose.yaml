@@ -1,0 +1,62 @@
+name: stateless-app
+
+# app1 と app2 の共通の設定
+x-app: &app
+  build: .
+  image: stateless-app
+  cpus: 0.5
+  environment:
+    DATABASE_URL: postgres://shop:shop@db:5432/shop
+    # SESSION_STORE=db docker compose up -d で、セッションを DB に置く
+    SESSION_STORE: ${SESSION_STORE:-memory}
+  depends_on:
+    db:
+      condition: service_healthy
+  healthcheck:
+    test:
+      - CMD
+      - node
+      - -e
+      - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+    interval: 2s
+    retries: 30
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  app1:
+    <<: *app
+    hostname: app1
+    cpuset: '1'
+
+  app2:
+    <<: *app
+    hostname: app2
+    cpuset: '2'
+
+  lb:
+    image: nginx:1.30.9
+    cpus: 0.5
+    cpuset: '3'
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      app1:
+        condition: service_healthy
+      app2:
+        condition: service_healthy

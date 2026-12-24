@@ -1,0 +1,65 @@
+name: connection-pool
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    # max_connections は指定しないので、初期値の100
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  # docker compose up -d --scale app=12 で台数を変える
+  app:
+    build: .
+    # 12台が入るように、1台は小さくする
+    cpus: 0.25
+    cpuset: '1,2,3'
+    environment:
+      # PgBouncer を通すときは DB_HOST=pgbouncer DB_PORT=6432
+      DATABASE_URL: postgres://shop_app:shop_app@${DB_HOST:-db}:${DB_PORT:-5432}/shop
+      PGPOOL_MAX: ${PGPOOL_MAX:-10}
+      PG_CONNECT_TIMEOUT_MS: ${PG_CONNECT_TIMEOUT_MS:-2000}
+      PAY_OUTSIDE_TX: ${PAY_OUTSIDE_TX:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 30
+
+  pgbouncer:
+    build: ./pgbouncer
+    cpus: 0.5
+    cpuset: '1,2,3'
+    volumes:
+      - ./pgbouncer/pgbouncer.ini:/etc/pgbouncer/pgbouncer.ini:ro
+      - ./pgbouncer/userlist.txt:/etc/pgbouncer/userlist.txt:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  lb:
+    image: nginx:1.30.9
+    cpus: 1.0
+    cpuset: '1,2,3'
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      app:
+        condition: service_healthy

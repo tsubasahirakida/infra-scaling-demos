@@ -1,0 +1,23 @@
+== processes=1
+scale-up-app-1 cpu=103.37% mem=97.87MiB / 7.668GiB
+ state | wait_event_type | wait_event | count 
+-------+-----------------+------------+-------
+ idle  | Client          | ClientRead |    10
+(1 row)
+
+scale-up-app-1  | pid=1 pool total=10 idle=0 waiting=30 eventloop_p99=14ms
+scale-up-app-1  | pid=1 pool total=10 idle=0 waiting=29 eventloop_p99=12ms
+scale-up-app-1  | pid=1 pool total=10 idle=0 waiting=19 eventloop_p99=13ms
+== processes=2
+scale-up-app-1 cpu=108.06% mem=180MiB / 7.668GiB
+ state  | wait_event_type | wait_event | count 
+--------+-----------------+------------+-------
+ idle   |                 |            |     7
+ active | Client          | ClientRead |     5
+ active |                 |            |     4
+ idle   | Client          | ClientRead |     4
+(4 rows)
+
+scale-up-app-1  | pid=15 pool total=10 idle=0 waiting=11 eventloop_p99=13ms
+scale-up-app-1  | pid=15 pool total=10 idle=0 waiting=9 eventloop_p99=16ms
+scale-up-app-1  | pid=16 pool total=10 idle=0 waiting=6 eventloop_p99=14ms

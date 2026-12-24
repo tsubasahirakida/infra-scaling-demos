@@ -1,0 +1,8 @@
+(指定なし)               availableParallelism=4 cpus().length=4
+--cpus 0.5                   availableParallelism=1 cpus().length=4
+--cpus 1                     availableParallelism=1 cpus().length=4
+--cpus 2                     availableParallelism=2 cpus().length=4
+--cpus 2.5                   availableParallelism=2 cpus().length=4
+--cpuset-cpus 1              availableParallelism=1 cpus().length=4
+--cpuset-cpus 1,2            availableParallelism=2 cpus().length=4
+--cpus 1 --cpuset-cpus 1,2   availableParallelism=1 cpus().length=4

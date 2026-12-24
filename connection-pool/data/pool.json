@@ -1,0 +1,338 @@
+[
+  {
+    "condition": "4x10-intx",
+    "requests": {
+      "median": 18000,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 66.1,
+      "min": 66,
+      "max": 66.2
+    },
+    "p95": {
+      "median": 2249.8,
+      "min": 2248.5,
+      "max": 2255.3
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 40,
+      "min": 40,
+      "max": 40
+    },
+    "busy": {
+      "median": 40,
+      "min": 40,
+      "max": 40
+    },
+    "tooMany": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "poolTimeout": {
+      "median": 11897,
+      "min": 11880,
+      "max": 11913
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x10-intx",
+    "requests": {
+      "median": 18001,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 26.4,
+      "min": 26.1,
+      "max": 27.2
+    },
+    "p95": {
+      "median": 625.9,
+      "min": 533.1,
+      "max": 1166
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 96,
+      "min": 96,
+      "max": 96
+    },
+    "busy": {
+      "median": 96,
+      "min": 96,
+      "max": 96
+    },
+    "tooMany": {
+      "median": 4746,
+      "min": 4707,
+      "max": 4893
+    },
+    "poolTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x7-intx",
+    "requests": {
+      "median": 18001,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 28.6,
+      "min": 28.5,
+      "max": 29
+    },
+    "p95": {
+      "median": 2204.2,
+      "min": 2203.6,
+      "max": 2210.9
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 84,
+      "min": 84,
+      "max": 84
+    },
+    "busy": {
+      "median": 84,
+      "min": 84,
+      "max": 84
+    },
+    "tooMany": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "poolTimeout": {
+      "median": 5152,
+      "min": 5136,
+      "max": 5212
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x7-outside",
+    "requests": {
+      "median": 18000,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 250.2,
+      "min": 246.7,
+      "max": 250.6
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 84,
+      "min": 84,
+      "max": 84
+    },
+    "busy": {
+      "median": 3,
+      "min": 2,
+      "max": 21
+    },
+    "tooMany": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "poolTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x10-outside",
+    "requests": {
+      "median": 18001,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 0.4,
+      "min": 0.1,
+      "max": 0.4
+    },
+    "p95": {
+      "median": 247.2,
+      "min": 242.8,
+      "max": 252.1
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 96,
+      "min": 96,
+      "max": 96
+    },
+    "busy": {
+      "median": 18,
+      "min": 3,
+      "max": 30
+    },
+    "tooMany": {
+      "median": 65,
+      "min": 12,
+      "max": 73
+    },
+    "poolTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x10-outside-bouncer",
+    "requests": {
+      "median": 18001,
+      "min": 18000,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 251.3,
+      "min": 245.3,
+      "max": 252.8
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 20,
+      "min": 20,
+      "max": 20
+    },
+    "busy": {
+      "median": 2,
+      "min": 1,
+      "max": 3
+    },
+    "tooMany": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "poolTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "12x10-intx-bouncer",
+    "requests": {
+      "median": 18001,
+      "min": 18001,
+      "max": 18001
+    },
+    "failedPercent": {
+      "median": 82.2,
+      "min": 82.2,
+      "max": 82.3
+    },
+    "p95": {
+      "median": 3279.2,
+      "min": 3279,
+      "max": 3280
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "connections": {
+      "median": 20,
+      "min": 20,
+      "max": 20
+    },
+    "busy": {
+      "median": 20,
+      "min": 20,
+      "max": 20
+    },
+    "tooMany": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "poolTimeout": {
+      "median": 14802,
+      "min": 14801,
+      "max": 14807
+    },
+    "connectTimeout": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  }
+]

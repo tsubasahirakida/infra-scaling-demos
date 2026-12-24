@@ -1,0 +1,170 @@
+[
+  {
+    "condition": "list-cpu0.5-p1",
+    "runs": 3,
+    "returned": {
+      "median": 2805.8,
+      "min": 2644.1,
+      "max": 2896.57
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 50.91,
+      "min": 50.7,
+      "max": 50.97
+    },
+    "dbCpu": {
+      "median": 53.79,
+      "min": 51.6,
+      "max": 54.03
+    }
+  },
+  {
+    "condition": "list-cpu1.0-p1",
+    "runs": 3,
+    "returned": {
+      "median": 4827.63,
+      "min": 4783.07,
+      "max": 4877.1
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 92.05,
+      "min": 91.37,
+      "max": 92.64
+    },
+    "dbCpu": {
+      "median": 90.7,
+      "min": 86.12,
+      "max": 92.12
+    }
+  },
+  {
+    "condition": "list-cpu2.0-p2",
+    "runs": 3,
+    "returned": {
+      "median": 4463.6,
+      "min": 4462.33,
+      "max": 4514.97
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 104.27,
+      "min": 103.96,
+      "max": 112.13
+    },
+    "dbCpu": {
+      "median": 94.22,
+      "min": 94.03,
+      "max": 94.61
+    }
+  },
+  {
+    "condition": "similar-cpu0.5-p1",
+    "runs": 3,
+    "returned": {
+      "median": 90.53,
+      "min": 89.6,
+      "max": 91.4
+    },
+    "failedPercent": {
+      "median": 0.22,
+      "min": 0.22,
+      "max": 0.22
+    },
+    "appCpu": {
+      "median": 50.4,
+      "min": 50.25,
+      "max": 50.78
+    },
+    "dbCpu": {
+      "median": 0.02,
+      "min": 0.01,
+      "max": 2.82
+    }
+  },
+  {
+    "condition": "similar-cpu1.0-p1",
+    "runs": 3,
+    "returned": {
+      "median": 191.3,
+      "min": 189.9,
+      "max": 192.3
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 100.49,
+      "min": 100.39,
+      "max": 101.39
+    },
+    "dbCpu": {
+      "median": 1.31,
+      "min": 0,
+      "max": 3.69
+    }
+  },
+  {
+    "condition": "similar-cpu2.0-p1",
+    "runs": 3,
+    "returned": {
+      "median": 198.53,
+      "min": 197.37,
+      "max": 202.4
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 111.27,
+      "min": 105.73,
+      "max": 112.62
+    },
+    "dbCpu": {
+      "median": 0.9,
+      "min": 0,
+      "max": 3.53
+    }
+  },
+  {
+    "condition": "similar-cpu2.0-p2",
+    "runs": 3,
+    "returned": {
+      "median": 327.03,
+      "min": 326.8,
+      "max": 330.37
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "appCpu": {
+      "median": 202.47,
+      "min": 201.77,
+      "max": 202.99
+    },
+    "dbCpu": {
+      "median": 4.08,
+      "min": 0,
+      "max": 4.23
+    }
+  }
+]

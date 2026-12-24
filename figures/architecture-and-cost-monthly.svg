@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1090" viewBox="0 0 800 1090" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="28" fill="#111">
+<rect width="800" height="1090" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<defs>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#fff"/><rect width="6" height="12" fill="#c2410c"/></pattern>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><circle cx="6" cy="6" r="3" fill="#374151"/></pattern>
+</defs>
+<text x="400" y="52" text-anchor="middle" font-size="34" font-weight="700">月額の内訳（ドル）</text>
+<text x="400" y="96" text-anchor="middle" >計算値。通信量などは含まない</text>
+<text x="20" y="171" font-weight="700">小</text>
+<rect x="160.0" y="130" width="25.6" height="60" fill="url(#stripe)" stroke="#111" stroke-width="2"/>
+<rect x="185.6" y="130" width="7.8" height="60" fill="#fbbf24" stroke="#111" stroke-width="2"/>
+<rect x="193.4" y="130" width="7.3" height="60" fill="#1e3a8a" stroke="#111" stroke-width="2"/>
+<rect x="200.7" y="130" width="2.0" height="60" fill="url(#dots)" stroke="#111" stroke-width="2"/>
+<text x="214.74063733333332" y="171" font-weight="700">123</text>
+<text x="20" y="271" font-weight="700">小・2AZ</text>
+<rect x="160.0" y="230" width="42.6" height="60" fill="url(#stripe)" stroke="#111" stroke-width="2"/>
+<rect x="202.6" y="230" width="15.6" height="60" fill="#fbbf24" stroke="#111" stroke-width="2"/>
+<rect x="218.2" y="230" width="14.6" height="60" fill="#1e3a8a" stroke="#111" stroke-width="2"/>
+<rect x="232.8" y="230" width="2.0" height="60" fill="url(#dots)" stroke="#111" stroke-width="2"/>
+<text x="246.77655466666664" y="271" font-weight="700">216</text>
+<text x="20" y="371" font-weight="700">中</text>
+<rect x="160.0" y="330" width="42.6" height="60" fill="url(#stripe)" stroke="#111" stroke-width="2"/>
+<rect x="202.6" y="330" width="15.6" height="60" fill="#fbbf24" stroke="#111" stroke-width="2"/>
+<rect x="218.2" y="330" width="55.9" height="60" fill="#1e3a8a" stroke="#111" stroke-width="2"/>
+<rect x="274.1" y="330" width="2.0" height="60" fill="url(#dots)" stroke="#111" stroke-width="2"/>
+<text x="288.113088" y="371" font-weight="700">335</text>
+<text x="20" y="471" font-weight="700">大</text>
+<rect x="160.0" y="430" width="60.8" height="60" fill="url(#stripe)" stroke="#111" stroke-width="2"/>
+<rect x="220.8" y="430" width="93.6" height="60" fill="#fbbf24" stroke="#111" stroke-width="2"/>
+<rect x="314.4" y="430" width="318.8" height="60" fill="#1e3a8a" stroke="#111" stroke-width="2"/>
+<rect x="633.1" y="430" width="32.7" height="60" fill="url(#dots)" stroke="#111" stroke-width="2"/>
+<text x="677.8513546666667" y="471" font-weight="700">1,459</text>
+<rect x="30" y="560" width="44" height="34" fill="url(#stripe)" stroke="#111" stroke-width="2"/>
+<text x="90" y="587" font-weight="700">固定分（ALB・NAT・IPv4）</text>
+<text x="30" y="634" >小 74</text>
+<text x="185" y="634" >小・2AZ 123</text>
+<text x="440" y="634" >中 123</text>
+<text x="615" y="634" >大 175</text>
+<rect x="30" y="680" width="44" height="34" fill="#fbbf24" stroke="#111" stroke-width="2"/>
+<text x="90" y="707" font-weight="700">アプリ</text>
+<text x="30" y="754" >小 22</text>
+<text x="185" y="754" >小・2AZ 45</text>
+<text x="440" y="754" >中 45</text>
+<text x="615" y="754" >大 270</text>
+<rect x="30" y="800" width="44" height="34" fill="#1e3a8a" stroke="#111" stroke-width="2"/>
+<text x="90" y="827" font-weight="700">DB</text>
+<text x="30" y="874" >小 21</text>
+<text x="185" y="874" >小・2AZ 42</text>
+<text x="440" y="874" >中 161</text>
+<text x="615" y="874" >大 920</text>
+<rect x="30" y="920" width="44" height="34" fill="url(#dots)" stroke="#111" stroke-width="2"/>
+<text x="90" y="947" font-weight="700">その他（LCU・キャッシュ・キュー）</text>
+<text x="30" y="994" >小 6</text>
+<text x="185" y="994" >小・2AZ 6</text>
+<text x="440" y="994" >中 6</text>
+<text x="615" y="994" >大 94</text>
+<text x="400" y="1064" text-anchor="middle" >中は Valkey と SQS を含まない</text>
+</svg>

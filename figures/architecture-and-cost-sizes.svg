@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1640" viewBox="0 0 800 1640" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="28" fill="#111">
+<rect width="800" height="1640" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<text x="30" y="44" font-weight="700">小：約123ドル/月</text>
+<rect x="250" y="64" width="300" height="56" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="400" y="102" text-anchor="middle" >ALB</text>
+<rect x="30" y="160" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="44" y="196" font-weight="700">AZ-a</text>
+<rect x="410" y="160" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="756" y="196" text-anchor="end" font-weight="700">AZ-c</text>
+<rect x="70" y="210" width="280" height="86" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="210" y="263" text-anchor="middle" >アプリ 1台</text>
+<path d="M310 120L210 207" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M210 296L210 345" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="70" y="348" width="280" height="86" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="210" y="401" text-anchor="middle" >DB（予備なし）</text>
+<text x="590" y="310" text-anchor="middle" >何も置かない</text>
+<text x="400" y="490" text-anchor="middle" >DB が壊れると、復元に数時間のことも</text>
+<text x="30" y="564" font-weight="700">小・2AZ：約216ドル/月</text>
+<rect x="250" y="584" width="300" height="56" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="400" y="622" text-anchor="middle" >ALB</text>
+<rect x="30" y="680" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="44" y="716" font-weight="700">AZ-a</text>
+<rect x="410" y="680" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="756" y="716" text-anchor="end" font-weight="700">AZ-c</text>
+<rect x="70" y="730" width="280" height="86" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="210" y="783" text-anchor="middle" >アプリ 1台</text>
+<path d="M310 640L210 727" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M210 816L210 865" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="450" y="730" width="280" height="86" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="590" y="783" text-anchor="middle" >アプリ 1台</text>
+<path d="M490 640L590 727" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M470 816L322 865" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="70" y="868" width="280" height="86" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="210" y="921" text-anchor="middle" >DB primary</text>
+<rect x="450" y="868" width="280" height="86" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="590" y="921" text-anchor="middle" >DB 予備</text>
+<path d="M350 926L447 926" stroke="#111" stroke-width="3" stroke-dasharray="8 8" fill="none" marker-end="url(#arrow)"/>
+<text x="400" y="1010" text-anchor="middle" >大きさは小のまま、2か所に置く</text>
+<text x="30" y="1084" font-weight="700">中：約335ドル/月</text>
+<rect x="250" y="1104" width="300" height="56" rx="8" fill="#fff" stroke="#111" stroke-width="3" /><text x="400" y="1142" text-anchor="middle" >ALB</text>
+<rect x="30" y="1200" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="44" y="1236" font-weight="700">AZ-a</text>
+<rect x="410" y="1200" width="360" height="290" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="3" stroke-dasharray="12 8"/><text x="756" y="1236" text-anchor="end" font-weight="700">AZ-c</text>
+<rect x="70" y="1250" width="280" height="86" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="210" y="1286" text-anchor="middle" >アプリ 1台〜</text><text x="210" y="1320" text-anchor="middle" >自動で増減</text>
+<path d="M310 1160L210 1247" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M210 1336L210 1385" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="450" y="1250" width="280" height="86" rx="8" fill="#fde68a" stroke="#111" stroke-width="3" /><text x="590" y="1286" text-anchor="middle" >アプリ 1台〜</text><text x="590" y="1320" text-anchor="middle" >自動で増減</text>
+<path d="M490 1160L590 1247" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<path d="M470 1336L322 1385" stroke="#111" stroke-width="3" stroke-dasharray="none" fill="none" marker-end="url(#arrow)"/>
+<rect x="70" y="1388" width="280" height="86" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="210" y="1424" text-anchor="middle" >DB primary</text><text x="210" y="1458" text-anchor="middle" >（大きめ）</text>
+<rect x="450" y="1388" width="280" height="86" rx="8" fill="#bfdbfe" stroke="#111" stroke-width="3" /><text x="590" y="1424" text-anchor="middle" >DB 予備</text><text x="590" y="1458" text-anchor="middle" >（大きめ）</text>
+<path d="M350 1446L447 1446" stroke="#111" stroke-width="3" stroke-dasharray="8 8" fill="none" marker-end="url(#arrow)"/>
+<text x="400" y="1530" text-anchor="middle" >必要なら Valkey と SQS を足す</text>
+<text x="400" y="1580" text-anchor="middle" >実線は通信、点線は複製。NAT などは省略</text>
+<text x="400" y="1624" text-anchor="middle" >CDN は ALB の手前に置く</text>
+</svg>
