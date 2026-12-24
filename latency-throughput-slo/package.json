@@ -1,0 +1,8 @@
+{
+  "name": "latency-throughput-slo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  }
+}
