@@ -1,0 +1,39 @@
+### closed 1 回目
+  █ THRESHOLDS 
+
+    http_req_duration{scenario:closed,expected_response:true}
+    ✓ 'p(95)<=300' p(95)=220.6ms
+
+    http_reqs{scenario:closed}
+    ✓ 'count>0' count=2535
+
+
+      { scenario:closed,expected_response:true }...: avg=197.25ms min=96.47ms med=195.33ms max=402.43ms p(90)=214.79ms p(95)=220.6ms 
+    http_reqs......................................: 2636   43.87207/s
+      { scenario:closed }..........................: 2535   42.191084/s
+### closed 2 回目
+  █ THRESHOLDS 
+
+    http_req_duration{scenario:closed,expected_response:true}
+    ✓ 'p(95)<=300' p(95)=221.4ms
+
+    http_reqs{scenario:closed}
+    ✓ 'count>0' count=2531
+
+
+      { scenario:closed,expected_response:true }...: avg=197.64ms min=108.76ms med=195.85ms max=389.32ms p(90)=215.3ms  p(95)=221.4ms 
+    http_reqs......................................: 2632   43.786467/s
+      { scenario:closed }..........................: 2531   42.106211/s
+### closed 3 回目
+  █ THRESHOLDS 
+
+    http_req_duration{scenario:closed,expected_response:true}
+    ✓ 'p(95)<=300' p(95)=218.89ms
+
+    http_reqs{scenario:closed}
+    ✓ 'count>0' count=2547
+
+
+      { scenario:closed,expected_response:true }...: avg=196.65ms min=158.89ms med=195.32ms max=381.69ms p(90)=213.88ms p(95)=218.89ms
+    http_reqs......................................: 2647   44.009648/s
+      { scenario:closed }..........................: 2547   42.347024/s

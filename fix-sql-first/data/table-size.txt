@@ -1,0 +1,5 @@
+ products_table_size 
+---------------------
+ 39 MB
+(1 row)
+

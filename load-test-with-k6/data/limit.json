@@ -1,0 +1,166 @@
+{
+  "runs": 3,
+  "steps": [
+    {
+      "rate": 10,
+      "returned": {
+        "median": 10.1,
+        "min": 10.1,
+        "max": 10.1
+      },
+      "p95": {
+        "median": 36.7,
+        "min": 35.7,
+        "max": 37.1
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 20,
+      "returned": {
+        "median": 20.1,
+        "min": 20.1,
+        "max": 20.1
+      },
+      "p95": {
+        "median": 23,
+        "min": 22.9,
+        "max": 23.3
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 30,
+      "returned": {
+        "median": 30.1,
+        "min": 30.1,
+        "max": 30.1
+      },
+      "p95": {
+        "median": 23,
+        "min": 22.4,
+        "max": 24.9
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 40,
+      "returned": {
+        "median": 40,
+        "min": 39.8,
+        "max": 40.1
+      },
+      "p95": {
+        "median": 40.3,
+        "min": 30.4,
+        "max": 48.7
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 50,
+      "returned": {
+        "median": 49.1,
+        "min": 48.9,
+        "max": 49.4
+      },
+      "p95": {
+        "median": 249,
+        "min": 236.2,
+        "max": 264.6
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 60,
+      "returned": {
+        "median": 50,
+        "min": 49.9,
+        "max": 50.1
+      },
+      "p95": {
+        "median": 1673.4,
+        "min": 1653.5,
+        "max": 1714.2
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "rate": 80,
+      "returned": {
+        "median": 50.5,
+        "min": 50.3,
+        "max": 50.8
+      },
+      "p95": {
+        "median": 3967.2,
+        "min": 3966.5,
+        "max": 3971.9
+      },
+      "failed": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "dropped": {
+        "median": 127,
+        "min": 124,
+        "max": 127
+      }
+    }
+  ]
+}

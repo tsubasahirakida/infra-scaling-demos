@@ -1,0 +1,12 @@
+cpus=1.0 cpuset=0 round=1 clients=1 tps=51.0
+cpus=1.0 cpuset=0 round=1 clients=10 tps=50.7
+cpus=1.0 cpuset=0 round=2 clients=1 tps=51.1
+cpus=1.0 cpuset=0 round=2 clients=10 tps=51.3
+cpus=1.0 cpuset=0 round=3 clients=1 tps=51.2
+cpus=1.0 cpuset=0 round=3 clients=10 tps=50.8
+cpus=1.0 only round=1 clients=1 tps=50.5
+cpus=1.0 only round=1 clients=10 tps=20.1
+cpus=1.0 only round=2 clients=1 tps=50.5
+cpus=1.0 only round=2 clients=10 tps=20.5
+cpus=1.0 only round=3 clients=1 tps=50.5
+cpus=1.0 only round=3 clients=10 tps=20.1

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1140" viewBox="0 0 800 1140" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<rect width="800" height="1140" fill="#fff"/>
+<text x="400" y="50" font-size="28" fill="#111" text-anchor="middle" font-weight="700" style="font-size:36px">商品一覧の限界（直す前）</text>
+<text x="400" y="92" font-size="28" fill="#111" text-anchor="middle" style="font-size:26px">点は3回の中央の値、縦の線は最小から最大</text>
+<text x="40" y="145" font-size="28" fill="#111" text-anchor="middle" font-weight="700" style="text-anchor:start">返した量（req/s）</text>
+<line x1="130" x2="770" y1="530" y2="530" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="539" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">0</text>
+<line x1="130" x2="770" y1="440" y2="440" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="449" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">20</text>
+<line x1="130" x2="770" y1="350" y2="350" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="359" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">40</text>
+<line x1="130" x2="770" y1="260" y2="260" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="269" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">60</text>
+<line x1="130" x2="770" y1="170" y2="170" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="179" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">80</text>
+<text x="160" y="568" font-size="28" fill="#111" text-anchor="middle" >10</text>
+<text x="242.85714285714286" y="568" font-size="28" fill="#111" text-anchor="middle" >20</text>
+<text x="325.7142857142857" y="568" font-size="28" fill="#111" text-anchor="middle" >30</text>
+<text x="408.57142857142856" y="568" font-size="28" fill="#111" text-anchor="middle" >40</text>
+<text x="491.42857142857144" y="568" font-size="28" fill="#111" text-anchor="middle" >50</text>
+<text x="574.2857142857142" y="568" font-size="28" fill="#111" text-anchor="middle" >60</text>
+<text x="740" y="568" font-size="28" fill="#111" text-anchor="middle" >80</text>
+<line x1="160" x2="160" y1="484.55" y2="484.55" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="151" x2="169" y1="484.55" y2="484.55" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="151" x2="169" y1="484.55" y2="484.55" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="160" cy="484.55" r="8" fill="#1e3a8a"/>
+<line x1="242.85714285714286" x2="242.85714285714286" y1="439.54999999999995" y2="439.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="233.85714285714286" x2="251.85714285714286" y1="439.54999999999995" y2="439.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="233.85714285714286" x2="251.85714285714286" y1="439.54999999999995" y2="439.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="242.85714285714286" cy="439.54999999999995" r="8" fill="#1e3a8a"/>
+<line x1="325.7142857142857" x2="325.7142857142857" y1="394.54999999999995" y2="394.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="316.7142857142857" x2="334.7142857142857" y1="394.54999999999995" y2="394.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="316.7142857142857" x2="334.7142857142857" y1="394.54999999999995" y2="394.54999999999995" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="325.7142857142857" cy="394.54999999999995" r="8" fill="#1e3a8a"/>
+<line x1="408.57142857142856" x2="408.57142857142856" y1="349.55" y2="350.90000000000003" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="399.57142857142856" x2="417.57142857142856" y1="349.55" y2="349.55" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="399.57142857142856" x2="417.57142857142856" y1="350.90000000000003" y2="350.90000000000003" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="408.57142857142856" cy="350" r="8" fill="#1e3a8a"/>
+<line x1="491.42857142857144" x2="491.42857142857144" y1="307.70000000000005" y2="309.95000000000005" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="482.42857142857144" x2="500.42857142857144" y1="307.70000000000005" y2="307.70000000000005" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="482.42857142857144" x2="500.42857142857144" y1="309.95000000000005" y2="309.95000000000005" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="491.42857142857144" cy="309.04999999999995" r="8" fill="#1e3a8a"/>
+<line x1="574.2857142857142" x2="574.2857142857142" y1="304.55" y2="305.45" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="565.2857142857142" x2="583.2857142857142" y1="304.55" y2="304.55" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="565.2857142857142" x2="583.2857142857142" y1="305.45" y2="305.45" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="574.2857142857142" cy="305" r="8" fill="#1e3a8a"/>
+<line x1="740" x2="740" y1="301.4" y2="303.65000000000003" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="731" x2="749" y1="301.4" y2="301.4" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="731" x2="749" y1="303.65000000000003" y2="303.65000000000003" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="740" cy="302.75" r="8" fill="#1e3a8a"/>
+<polyline points="160,484.55 242.85714285714286,439.54999999999995 325.7142857142857,394.54999999999995 408.57142857142856,350 491.42857142857144,309.04999999999995 574.2857142857142,305 740,302.75" fill="none" stroke="#1e3a8a" stroke-width="5"/>
+<polyline points="160,485 242.85714285714286,440 325.7142857142857,395 408.57142857142856,350 491.42857142857144,305 574.2857142857142,260 740,170" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="150" y="206" font-size="28" fill="#111" text-anchor="middle" style="font-size:26px;text-anchor:start">破線：届けた量と同じ</text>
+<text x="40" y="655" font-size="28" fill="#111" text-anchor="middle" font-weight="700" style="text-anchor:start">p95（ミリ秒、対数の目盛り）</text>
+<line x1="130" x2="770" y1="1040" y2="1040" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="1049" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">10</text>
+<line x1="130" x2="770" y1="920" y2="920" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="929" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">100</text>
+<line x1="130" x2="770" y1="800" y2="800" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="809" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">1,000</text>
+<line x1="130" x2="770" y1="680" y2="680" stroke="#d1d5db" stroke-width="2"/>
+<text x="118" y="689" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">10,000</text>
+<text x="160" y="1078" font-size="28" fill="#111" text-anchor="middle" >10</text>
+<text x="242.85714285714286" y="1078" font-size="28" fill="#111" text-anchor="middle" >20</text>
+<text x="325.7142857142857" y="1078" font-size="28" fill="#111" text-anchor="middle" >30</text>
+<text x="408.57142857142856" y="1078" font-size="28" fill="#111" text-anchor="middle" >40</text>
+<text x="491.42857142857144" y="1078" font-size="28" fill="#111" text-anchor="middle" >50</text>
+<text x="574.2857142857142" y="1078" font-size="28" fill="#111" text-anchor="middle" >60</text>
+<text x="740" y="1078" font-size="28" fill="#111" text-anchor="middle" >80</text>
+<line x1="160" x2="160" y1="971.6751308461945" y2="973.6798140665368" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="151" x2="169" y1="971.6751308461945" y2="971.6751308461945" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="151" x2="169" y1="973.6798140665368" y2="973.6798140665368" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="160" cy="972.2400722897493" r="8" fill="#1e3a8a"/>
+<line x1="242.85714285714286" x2="242.85714285714286" y1="995.9172894768777" y2="996.8197421192134" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="233.85714285714286" x2="251.85714285714286" y1="995.9172894768777" y2="995.9172894768777" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="233.85714285714286" x2="251.85714285714286" y1="996.8197421192134" y2="996.8197421192134" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="242.85714285714286" cy="996.5926596778888" r="8" fill="#1e3a8a"/>
+<line x1="325.7142857142857" x2="325.7142857142857" y1="992.4560783485116" y2="997.9702377999005" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="316.7142857142857" x2="334.7142857142857" y1="992.4560783485116" y2="992.4560783485116" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="316.7142857142857" x2="334.7142857142857" y1="997.9702377999005" y2="997.9702377999005" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="325.7142857142857" cy="996.5926596778888" r="8" fill="#1e3a8a"/>
+<line x1="408.57142857142856" x2="408.57142857142856" y1="957.4965246542439" y2="982.0551699669495" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="399.57142857142856" x2="417.57142857142856" y1="957.4965246542439" y2="957.4965246542439" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="399.57142857142856" x2="417.57142857142856" y1="982.0551699669495" y2="982.0551699669495" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="408.57142857142856" cy="967.3633944630669" r="8" fill="#1e3a8a"/>
+<line x1="491.42857142857144" x2="491.42857142857144" y1="869.2892192178222" y2="875.2064128067004" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="482.42857142857144" x2="500.42857142857144" y1="869.2892192178222" y2="869.2892192178222" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="482.42857142857144" x2="500.42857142857144" y1="875.2064128067004" y2="875.2064128067004" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="491.42857142857144" cy="872.4560783485117" r="8" fill="#1e3a8a"/>
+<line x1="574.2857142857142" x2="574.2857142857142" y1="771.9126211080336" y2="773.7914960900334" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="565.2857142857142" x2="583.2857142857142" y1="771.9126211080336" y2="771.9126211080336" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="565.2857142857142" x2="583.2857142857142" y1="773.7914960900334" y2="773.7914960900334" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="574.2857142857142" cy="773.1680282420368" r="8" fill="#1e3a8a"/>
+<line x1="740" x2="740" y1="728.1202033056367" y2="728.1911049653365" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="731" x2="749" y1="728.1202033056367" y2="728.1202033056367" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="731" x2="749" y1="728.1911049653365" y2="728.1911049653365" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="740" cy="728.1819085660336" r="8" fill="#1e3a8a"/>
+<polyline points="160,972.2400722897493 242.85714285714286,996.5926596778888 325.7142857142857,996.5926596778888 408.57142857142856,967.3633944630669 491.42857142857144,872.4560783485117 574.2857142857142,773.1680282420368 740,728.1819085660336" fill="none" stroke="#1e3a8a" stroke-width="5"/>
+<line x1="130" x2="770" y1="862.7454494336405" y2="862.7454494336405" stroke="#b91c1c" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="140" y="850.7454494336405" font-size="28" fill="#111" text-anchor="middle" font-weight="700" style="text-anchor:start;fill:#b91c1c">目標 300ms</text>
+<text x="400" y="1122" font-size="28" fill="#111" text-anchor="middle" >毎秒届けた件数（req/s）</text>
+</svg>

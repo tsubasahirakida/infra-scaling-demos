@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#fed7aa"/><rect width="6" height="14" fill="#c2410c"/></pattern></defs>
+<rect width="800" height="720" fill="#fff"/>
+<text x="400" y="48" font-size="28" fill="#111" text-anchor="middle" font-weight="700" style="font-size:36px">CPU の使用率（上限に対する割合）</text>
+<rect x="200" y="78" width="34" height="34" fill="#1e3a8a"/>
+<text x="244" y="106" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:start">アプリ（上限0.5）</text>
+<rect x="510" y="78" width="34" height="34" fill="url(#h)"/>
+<text x="554" y="106" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:start">DB（上限1.0）</text>
+<line x1="110" x2="770" y1="590" y2="590" stroke="#d1d5db" stroke-width="2"/>
+<text x="98" y="599" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">0%</text>
+<line x1="110" x2="770" y1="500" y2="500" stroke="#d1d5db" stroke-width="2"/>
+<text x="98" y="509" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">25%</text>
+<line x1="110" x2="770" y1="410" y2="410" stroke="#d1d5db" stroke-width="2"/>
+<text x="98" y="419" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">50%</text>
+<line x1="110" x2="770" y1="320" y2="320" stroke="#d1d5db" stroke-width="2"/>
+<text x="98" y="329" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">75%</text>
+<line x1="110" x2="770" y1="230" y2="230" stroke="#d1d5db" stroke-width="2"/>
+<text x="98" y="239" font-size="28" fill="#111" text-anchor="middle" style="text-anchor:end">100%</text>
+<rect x="150" y="561.2" width="100" height="28.8" fill="#1e3a8a"/>
+<text x="200" y="549.2" font-size="28" fill="#111" text-anchor="middle" font-weight="700">8%</text>
+<text x="200" y="626" font-size="28" fill="#111" text-anchor="middle" >アプリ</text>
+<rect x="270" y="230" width="100" height="360" fill="url(#h)"/>
+<text x="320" y="218" font-size="28" fill="#111" text-anchor="middle" font-weight="700">100%</text>
+<text x="320" y="626" font-size="28" fill="#111" text-anchor="middle" >DB</text>
+<text x="260" y="676" font-size="28" fill="#111" text-anchor="middle" font-weight="700">商品一覧</text>
+<rect x="490" y="230" width="100" height="360" fill="#1e3a8a"/>
+<text x="540" y="218" font-size="28" fill="#111" text-anchor="middle" font-weight="700">100%</text>
+<text x="540" y="626" font-size="28" fill="#111" text-anchor="middle" >アプリ</text>
+<rect x="610" y="579.2" width="100" height="10.8" fill="url(#h)"/>
+<text x="660" y="567.2" font-size="28" fill="#111" text-anchor="middle" font-weight="700">3%</text>
+<text x="660" y="626" font-size="28" fill="#111" text-anchor="middle" >DB</text>
+<text x="600" y="676" font-size="28" fill="#111" text-anchor="middle" font-weight="700">似た商品</text>
+</svg>

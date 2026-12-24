@@ -1,0 +1,99 @@
+##### 1 回目
+NOTICE:  table "bench_pk" does not exist, skipping
+NOTICE:  table "bench_one" does not exist, skipping
+NOTICE:  table "bench_all" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Timing is on.
+=== 主キーだけ
+INSERT 0 200000
+Time: 204.028 ms
+=== 主キー + 一覧用の1つ
+INSERT 0 200000
+Time: 583.245 ms
+=== 主キー + 5つ
+INSERT 0 200000
+Time: 1897.821 ms (00:01.898)
+Timing is off.
+   table   | table_size | index_size 
+-----------+------------+------------
+ bench_pk  | 13 MB      | 4408 kB
+ bench_one | 13 MB      | 16 MB
+ bench_all | 13 MB      | 34 MB
+(3 rows)
+
+DROP TABLE
+##### 2 回目
+NOTICE:  table "bench_pk" does not exist, skipping
+NOTICE:  table "bench_one" does not exist, skipping
+NOTICE:  table "bench_all" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Timing is on.
+=== 主キーだけ
+INSERT 0 200000
+Time: 206.119 ms
+=== 主キー + 一覧用の1つ
+INSERT 0 200000
+Time: 704.506 ms
+=== 主キー + 5つ
+INSERT 0 200000
+Time: 2146.932 ms (00:02.147)
+Timing is off.
+   table   | table_size | index_size 
+-----------+------------+------------
+ bench_pk  | 13 MB      | 4408 kB
+ bench_one | 13 MB      | 16 MB
+ bench_all | 13 MB      | 34 MB
+(3 rows)
+
+DROP TABLE
+##### 3 回目
+NOTICE:  table "bench_pk" does not exist, skipping
+NOTICE:  table "bench_one" does not exist, skipping
+NOTICE:  table "bench_all" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Timing is on.
+=== 主キーだけ
+INSERT 0 200000
+Time: 225.839 ms
+=== 主キー + 一覧用の1つ
+INSERT 0 200000
+Time: 697.782 ms
+=== 主キー + 5つ
+INSERT 0 200000
+Time: 2150.279 ms (00:02.150)
+Timing is off.
+   table   | table_size | index_size 
+-----------+------------+------------
+ bench_pk  | 13 MB      | 4408 kB
+ bench_one | 13 MB      | 16 MB
+ bench_all | 13 MB      | 34 MB
+(3 rows)
+
+DROP TABLE

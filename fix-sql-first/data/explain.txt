@@ -1,0 +1,60 @@
+NOTICE:  index "products_category_idx" does not exist, skipping
+NOTICE:  index "products_category_created_idx" does not exist, skipping
+DROP INDEX
+=== 1. インデックスなし
+                                                          QUERY PLAN                                                           
+-------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=13283.39..13283.44 rows=20 width=38) (actual time=21.600..21.602 rows=20.00 loops=1)
+   Buffers: shared hit=5000
+   ->  Sort  (cost=13283.39..13356.99 rows=29440 width=38) (actual time=21.599..21.600 rows=20.00 loops=1)
+         Sort Key: created_at DESC, id DESC
+         Sort Method: top-N heapsort  Memory: 27kB
+         Buffers: shared hit=5000
+         ->  Seq Scan on products  (cost=0.00..12500.00 rows=29440 width=38) (actual time=0.006..19.630 rows=30000.00 loops=1)
+               Filter: (category = 'category-3'::text)
+               Rows Removed by Filter: 570000
+               Buffers: shared hit=5000
+ Planning Time: 0.053 ms
+ Execution Time: 21.617 ms
+(12 rows)
+
+CREATE INDEX
+ANALYZE
+=== 2. category だけ
+                                                                      QUERY PLAN                                                                       
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=6445.30..6445.35 rows=20 width=38) (actual time=7.535..7.538 rows=20.00 loops=1)
+   Buffers: shared hit=5029
+   ->  Sort  (cost=6445.30..6517.05 rows=28700 width=38) (actual time=7.535..7.536 rows=20.00 loops=1)
+         Sort Key: created_at DESC, id DESC
+         Sort Method: top-N heapsort  Memory: 27kB
+         Buffers: shared hit=5029
+         ->  Bitmap Heap Scan on products  (cost=322.85..5681.60 rows=28700 width=38) (actual time=1.032..5.471 rows=30000.00 loops=1)
+               Recheck Cond: (category = 'category-3'::text)
+               Heap Blocks: exact=5000
+               Buffers: shared hit=5029
+               ->  Bitmap Index Scan on products_category_idx  (cost=0.00..315.68 rows=28700 width=0) (actual time=0.603..0.603 rows=30000.00 loops=1)
+                     Index Cond: (category = 'category-3'::text)
+                     Index Searches: 1
+                     Buffers: shared hit=29
+ Planning Time: 0.044 ms
+ Execution Time: 7.551 ms
+(16 rows)
+
+DROP INDEX
+CREATE INDEX
+ANALYZE
+=== 3. category と並び順の複合インデックス
+                                                                        QUERY PLAN                                                                         
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.42..14.81 rows=20 width=38) (actual time=0.006..0.011 rows=20.00 loops=1)
+   Buffers: shared hit=23
+   ->  Index Scan using products_category_created_idx on products  (cost=0.42..21200.10 rows=29480 width=38) (actual time=0.006..0.009 rows=20.00 loops=1)
+         Index Cond: (category = 'category-3'::text)
+         Index Searches: 1
+         Buffers: shared hit=23
+ Planning Time: 0.016 ms
+ Execution Time: 0.014 ms
+(8 rows)
+
+DROP INDEX

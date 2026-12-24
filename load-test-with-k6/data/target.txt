@@ -1,0 +1,54 @@
+### target 1 回目
+  █ THRESHOLDS 
+
+    dropped_iterations{scenario:target}
+    ✗ 'count==0' count=2291
+
+    http_req_duration{scenario:target,expected_response:true}
+    ✗ 'p(95)<=300' p(95)=4s
+
+    http_req_failed{scenario:target}
+    ✓ 'rate<=0.001' rate=0.00%
+
+
+      { scenario:target,expected_response:true }...: avg=3.7s  min=203.64ms med=3.94s max=4.05s p(90)=3.99s p(95)=4s
+      { scenario:target }..........................: 0.00%  0 out of 2709
+    http_reqs......................................: 2810   44.006211/s
+    dropped_iterations.............................: 2291   35.878373/s
+      { scenario:target }..........................: 2291   35.878373/s
+### target 2 回目
+  █ THRESHOLDS 
+
+    dropped_iterations{scenario:target}
+    ✗ 'count==0' count=2299
+
+    http_req_duration{scenario:target,expected_response:true}
+    ✗ 'p(95)<=300' p(95)=4s
+
+    http_req_failed{scenario:target}
+    ✓ 'rate<=0.001' rate=0.00%
+
+
+      { scenario:target,expected_response:true }...: avg=3.71s min=141.11ms med=3.95s max=4.03s p(90)=3.99s p(95)=4s
+      { scenario:target }..........................: 0.00%  0 out of 2702
+    http_reqs......................................: 2802   43.907444/s
+    dropped_iterations.............................: 2299   36.025415/s
+      { scenario:target }..........................: 2299   36.025415/s
+### target 3 回目
+  █ THRESHOLDS 
+
+    dropped_iterations{scenario:target}
+    ✗ 'count==0' count=2299
+
+    http_req_duration{scenario:target,expected_response:true}
+    ✗ 'p(95)<=300' p(95)=4.01s
+
+    http_req_failed{scenario:target}
+    ✓ 'rate<=0.001' rate=0.00%
+
+
+      { scenario:target,expected_response:true }...: avg=3.7s  min=219.74ms med=3.94s max=4.08s p(90)=4s p(95)=4.01s
+      { scenario:target }..........................: 0.00%  0 out of 2701
+    http_reqs......................................: 2802   43.933411/s
+    dropped_iterations.............................: 2299   36.046721/s
+      { scenario:target }..........................: 2299   36.046721/s
