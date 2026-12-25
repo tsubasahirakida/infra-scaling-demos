@@ -1,0 +1,39 @@
+--- DEDUPE=none CRASH=after-send
+ order_id | attempts | status | mails
+----------+----------+--------+-------
+        1 |        1 | done   |     1
+        2 |        1 | done   |     1
+        3 |        1 | done   |     1
+        4 |        1 | done   |     1
+        5 |        2 | done   |     2
+(5 rows)
+
+--- DEDUPE=mark CRASH=after-mark
+ order_id | attempts | status | mails
+----------+----------+--------+-------
+        1 |        1 | done   |     1
+        2 |        1 | done   |     1
+        3 |        1 | done   |     1
+        4 |        1 | done   |     1
+        5 |        2 | done   |     1
+(5 rows)
+
+--- DEDUPE=mark CRASH=after-send
+ order_id | attempts | status | mails
+----------+----------+--------+-------
+        1 |        1 | done   |     1
+        2 |        1 | done   |     1
+        3 |        1 | done   |     1
+        4 |        1 | done   |     1
+        5 |        2 | done   |     2
+(5 rows)
+
+--- DEDUPE=key CRASH=after-send
+ order_id | attempts | status | mails
+----------+----------+--------+-------
+        1 |        1 | done   |     1
+        2 |        1 | done   |     1
+        3 |        1 | done   |     1
+        4 |        1 | done   |     1
+        5 |        2 | done   |     1
+(5 rows)

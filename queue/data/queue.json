@@ -1,0 +1,68 @@
+[
+  {
+    "mail": "sync",
+    "requests": {
+      "median": 601,
+      "min": 600,
+      "max": 601
+    },
+    "failedRate": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "median": {
+      "median": 507.3,
+      "min": 507.1,
+      "max": 507.3
+    },
+    "p95": {
+      "median": 522.2,
+      "min": 519.9,
+      "max": 524.7
+    },
+    "waiting": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "oldest": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "mail": "queue",
+    "requests": {
+      "median": 600,
+      "min": 600,
+      "max": 601
+    },
+    "failedRate": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "median": {
+      "median": 205.9,
+      "min": 205.6,
+      "max": 206.6
+    },
+    "p95": {
+      "median": 216,
+      "min": 214.3,
+      "max": 216.8
+    },
+    "waiting": {
+      "median": 502,
+      "min": 502,
+      "max": 504
+    },
+    "oldest": {
+      "median": 25.5,
+      "min": 25.5,
+      "max": 25.6
+    }
+  }
+]

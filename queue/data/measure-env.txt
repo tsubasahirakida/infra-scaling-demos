@@ -1,0 +1,14 @@
+# 捨てた回は0回。採用した9回すべてで CPU を記録した（%は1コア分が100%）
+# 基準：ほかのコンテナの合計30%超、またはホスト側の合計500%超（k6 と Docker の仮想マシンを除く）
+# 500%は、cache の計測中に 80%（一番大きい1プロセス）→250%（合計）から緩めた値
+# 途中の250%なら、9回とも捨てていた
+# 列：各回の間の、ほかのコンテナの CPU の合計と、ホストの CPU の合計の最大値
+backlog-1 others_max=18% host_max=379%
+backlog-2 others_max=22% host_max=379%
+backlog-3 others_max=18% host_max=405%
+queue-1 others_max=18% host_max=365%
+queue-2 others_max=18% host_max=395%
+queue-3 others_max=17% host_max=369%
+sync-1 others_max=18% host_max=386%
+sync-2 others_max=20% host_max=381%
+sync-3 others_max=18% host_max=384%

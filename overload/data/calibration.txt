@@ -1,0 +1,43 @@
+# 守りなしの限界（sh scripts/calibrate.sh）。捨てる基準を通した回
+# 1度目の calib-8-1 と calib-20-1 は、queue のデモの作業（ビルドと、このアプリへの誤った約20件の POST）と
+# 重なった疑いがあるので、本文の値から除いた。残る4回と2度目の6回の、合わせて10回を使う（96.9〜135.5、中央 120.5）
+
+## 1度目
+calib-8-1: 返した量 108.6件/秒、p95 121ms
+calib-20-1: 返した量 129.5件/秒、p95 198ms
+calib-8-2: 返した量 131.0件/秒、p95 79ms
+calib-20-2: 返した量 130.5件/秒、p95 181ms
+calib-8-3: 返した量 125.8件/秒、p95 84ms
+calib-20-3: 返した量 135.5件/秒、p95 173ms
+
+# 各回の間の、ほかのコンテナとホストのほかの処理の CPU の合計の最大値（捨てた回を含む）
+calib-8-1 others_max=8% host_max=372% 10:29:09
+calib-20-1 others_max=7% host_max=426% 10:29:27
+discarded calib-8-2 others_max=0% host_max=532% 10:29:44
+calib-8-2 others_max=0% host_max=374% 10:30:22
+calib-20-2 others_max=0% host_max=365% 10:30:39
+discarded calib-8-3 others_max=0% host_max=525% 10:30:57
+calib-8-3 others_max=0% host_max=388% 10:31:36
+discarded calib-20-3 others_max=0% host_max=562% 10:31:53
+calib-20-3 others_max=0% host_max=384% 10:32:32
+
+## 2度目
+calib-8-1: 返した量 122.7件/秒、p95 88ms
+calib-20-1: 返した量 100.7件/秒、p95 244ms
+calib-8-2: 返した量 101.9件/秒、p95 106ms
+calib-20-2: 返した量 98.4件/秒、p95 271ms
+calib-8-3: 返した量 96.9件/秒、p95 113ms
+calib-20-3: 返した量 118.2件/秒、p95 232ms
+
+# 各回の間の CPU の最大値（捨てた回を含む）
+calib-8-1 others_max=0% host_max=381% 10:43:20
+calib-20-1 others_max=0% host_max=397% 10:43:49
+calib-8-2 others_max=0% host_max=396% 10:44:06
+discarded calib-20-2 others_max=0% host_max=503% 10:44:25
+calib-20-2 others_max=0% host_max=484% 10:45:03
+calib-8-3 others_max=0% host_max=462% 10:45:21
+calib-20-3 others_max=0% host_max=387% 10:45:38
+
+# 参考：量（BASE、SPIKE）を決めたときの測定。捨てる基準を通していないので、本文の限界には使わない
+ほかのコンテナが動いていた回: 52.1、61.7、55.6 件/秒（2人、8人、20人）
+後の回（直後のサンプルで、ほかのコンテナが 79〜107%）: 117.7、121.3、120.7、113.9 件/秒（8人、20人の順に2回）

@@ -1,0 +1,56 @@
+name: queue
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  app:
+    build: .
+    image: queue-app
+    cpus: 0.5
+    cpuset: '1'
+    environment:
+      DATABASE_URL: postgres://shop:shop@db:5432/shop
+      MAIL: ${MAIL:-queue}
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 30
+
+  # docker compose up -d --scale worker=6 で数を変える。1つは仕事を1件ずつ処理する
+  worker:
+    image: queue-app
+    command: ['node', 'dist/worker.js']
+    cpus: 0.25
+    cpuset: '2,3'
+    # 異常終了したら、起動し直す
+    restart: on-failure
+    environment:
+      DATABASE_URL: postgres://shop:shop@db:5432/shop
+      DEDUPE: ${DEDUPE:-key}
+      CRASH: ${CRASH:-}
+      LEASE_SECONDS: ${LEASE_SECONDS:-5}
+    depends_on:
+      app:
+        condition: service_healthy

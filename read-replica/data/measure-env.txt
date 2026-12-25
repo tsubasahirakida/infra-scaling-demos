@@ -1,0 +1,62 @@
+# 各回の間の、ほかのコンテナの CPU の合計と、ホストのほかの処理の合計の最大値
+primary-max-1 others_max=15% host_max=371% 08:51:29
+split-max-1 others_max=15% host_max=368% 08:52:26
+primary-rate-1 others_max=14% host_max=380% 08:53:27
+split-rate-1 others_max=16% host_max=393% 08:54:23
+primary-max-2 others_max=14% host_max=381% 08:55:20
+split-max-2 others_max=15% host_max=368% 08:56:16
+primary-rate-2 others_max=15% host_max=336% 08:57:17
+split-rate-2 others_max=14% host_max=373% 08:58:13
+primary-max-3 others_max=14% host_max=380% 08:59:09
+split-max-3 others_max=15% host_max=368% 09:00:06
+primary-rate-3 others_max=14% host_max=366% 09:01:06
+split-rate-3 others_max=14% host_max=362% 09:02:02
+# 負荷の半ばの、各コンテナの CPU
+== primary-max-1
+read-replica-app-1 8.16%
+read-replica-replica-1 0.01%
+read-replica-primary-1 98.70%
+== primary-max-2
+read-replica-app-1 0.70%
+read-replica-replica-1 0.00%
+read-replica-primary-1 100.33%
+== primary-max-3
+read-replica-app-1 3.32%
+read-replica-replica-1 0.00%
+read-replica-primary-1 100.60%
+== primary-rate-1
+read-replica-app-1 1.56%
+read-replica-replica-1 3.18%
+read-replica-primary-1 99.94%
+== primary-rate-2
+read-replica-app-1 1.28%
+read-replica-replica-1 0.00%
+read-replica-primary-1 99.30%
+== primary-rate-3
+read-replica-app-1 8.84%
+read-replica-replica-1 3.18%
+read-replica-primary-1 99.44%
+== split-max-1
+read-replica-app-1 1.93%
+read-replica-replica-1 94.72%
+read-replica-primary-1 100.32%
+== split-max-2
+read-replica-app-1 9.02%
+read-replica-replica-1 96.97%
+read-replica-primary-1 99.98%
+== split-max-3
+read-replica-app-1 7.80%
+read-replica-replica-1 100.28%
+read-replica-primary-1 100.97%
+== split-rate-1
+read-replica-app-1 9.19%
+read-replica-replica-1 59.71%
+read-replica-primary-1 64.37%
+== split-rate-2
+read-replica-app-1 2.39%
+read-replica-replica-1 60.37%
+read-replica-primary-1 60.67%
+== split-rate-3
+read-replica-app-1 8.94%
+read-replica-replica-1 59.34%
+read-replica-primary-1 65.30%

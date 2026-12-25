@@ -1,0 +1,47 @@
+name: overload
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    command:
+      - postgres
+      - -c
+      - max_parallel_workers_per_gather=0
+      - -c
+      - shared_buffers=256MB
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  app:
+    build: .
+    cpus: 0.5
+    cpuset: '1'
+    environment:
+      DATABASE_URL: postgres://shop:shop@db:5432/shop
+      # 守りの3つ。0 は「上限なし」（node-postgres の初期値と同じ）
+      LIMIT: ${LIMIT:-0}
+      PG_CONNECT_TIMEOUT_MS: ${PG_CONNECT_TIMEOUT_MS:-0}
+      STATEMENT_TIMEOUT_MS: ${STATEMENT_TIMEOUT_MS:-0}
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 30

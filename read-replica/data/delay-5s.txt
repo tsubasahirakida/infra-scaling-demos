@@ -1,0 +1,5 @@
+== delay 5s
+replica  見えた 0/10  読み先 replica  読み取りの中央値 2ms
+primary  見えた 10/10  読み先 primary  読み取りの中央値 2ms
+sticky   見えた 10/10  読み先 primary  読み取りの中央値 1ms
+wait     見えた 10/10  読み先 primary  読み取りの中央値 3011ms

@@ -1,0 +1,94 @@
+[
+  {
+    "condition": "primary-max",
+    "perSecond": {
+      "median": 16.4,
+      "min": 16.4,
+      "max": 16.4
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 526.3,
+      "min": 519.8,
+      "max": 526.8
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "split-max",
+    "perSecond": {
+      "median": 29.1,
+      "min": 28.5,
+      "max": 29.5
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 501,
+      "min": 498.7,
+      "max": 529.5
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "primary-rate",
+    "perSecond": {
+      "median": 15.9,
+      "min": 15.6,
+      "max": 15.9
+    },
+    "failedPercent": {
+      "median": 0.8,
+      "min": 0,
+      "max": 11.2
+    },
+    "p95": {
+      "median": 4800.1,
+      "min": 4709,
+      "max": 5001.8
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "split-rate",
+    "perSecond": {
+      "median": 20,
+      "min": 20,
+      "max": 20
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 83.1,
+      "min": 77.8,
+      "max": 83.2
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  }
+]

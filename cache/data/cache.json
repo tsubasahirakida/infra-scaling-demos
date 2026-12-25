@@ -1,0 +1,569 @@
+[
+  {
+    "condition": "ranking-off",
+    "requests": {
+      "median": 1159,
+      "min": 1155,
+      "max": 1160
+    },
+    "failedPercent": {
+      "median": 83.64,
+      "min": 83.62,
+      "max": 83.69
+    },
+    "p95": {
+      "median": 9528.65,
+      "min": 9412.78,
+      "max": 9556.29
+    },
+    "p99": {
+      "median": 9825.84,
+      "min": 9669.49,
+      "max": 9949.09
+    },
+    "max": {
+      "median": 9861.33,
+      "min": 9697.74,
+      "max": 9965.57
+    },
+    "dropped": {
+      "median": 3841,
+      "min": 3841,
+      "max": 3845
+    },
+    "queries": {
+      "median": 1159,
+      "min": 1155,
+      "max": 1160
+    },
+    "bursts": {
+      "median": 1,
+      "min": 1,
+      "max": 1
+    },
+    "largestBurst": {
+      "median": 1159,
+      "min": 1155,
+      "max": 1160
+    },
+    "dbCalls": {
+      "median": 1087,
+      "min": 1078,
+      "max": 1108
+    },
+    "dbMeanMs": {
+      "median": 548.9,
+      "min": 534.64,
+      "max": 553.98
+    },
+    "hitPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "ranking-on",
+    "requests": {
+      "median": 5000,
+      "min": 5000,
+      "max": 5000
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 12.55,
+      "min": 5.09,
+      "max": 23.65
+    },
+    "p99": {
+      "median": 2610.21,
+      "min": 2526.62,
+      "max": 2723.12
+    },
+    "max": {
+      "median": 3293.21,
+      "min": 3085.12,
+      "max": 3747.69
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 228,
+      "min": 200,
+      "max": 238
+    },
+    "bursts": {
+      "median": 4,
+      "min": 4,
+      "max": 5
+    },
+    "largestBurst": {
+      "median": 64,
+      "min": 59,
+      "max": 70
+    },
+    "dbCalls": {
+      "median": 230,
+      "min": 204,
+      "max": 239
+    },
+    "dbMeanMs": {
+      "median": 571.2,
+      "min": 562.2,
+      "max": 589.35
+    },
+    "hitPercent": {
+      "median": 95.49,
+      "min": 95.31,
+      "max": 96
+    }
+  },
+  {
+    "condition": "ranking-coalesce",
+    "requests": {
+      "median": 5000,
+      "min": 5000,
+      "max": 5000
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 2.98,
+      "min": 2.97,
+      "max": 3.13
+    },
+    "p99": {
+      "median": 20.96,
+      "min": 12.79,
+      "max": 25.24
+    },
+    "max": {
+      "median": 96.95,
+      "min": 89.03,
+      "max": 102.89
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 6,
+      "min": 5,
+      "max": 6
+    },
+    "bursts": {
+      "median": 6,
+      "min": 5,
+      "max": 6
+    },
+    "largestBurst": {
+      "median": 1,
+      "min": 1,
+      "max": 1
+    },
+    "dbCalls": {
+      "median": 7,
+      "min": 7,
+      "max": 7
+    },
+    "dbMeanMs": {
+      "median": 76.58,
+      "min": 68.32,
+      "max": 80.78
+    },
+    "hitPercent": {
+      "median": 99.1,
+      "min": 98.92,
+      "max": 99.18
+    }
+  },
+  {
+    "condition": "ranking-on-down",
+    "requests": {
+      "median": 1155,
+      "min": 1155,
+      "max": 1159
+    },
+    "failedPercent": {
+      "median": 83.69,
+      "min": 83.64,
+      "max": 83.81
+    },
+    "p95": {
+      "median": 9500.43,
+      "min": 9492.67,
+      "max": 9509.36
+    },
+    "p99": {
+      "median": 9911.25,
+      "min": 9749.7,
+      "max": 9923.39
+    },
+    "max": {
+      "median": 9951.58,
+      "min": 9795.65,
+      "max": 9971.22
+    },
+    "dropped": {
+      "median": 3845,
+      "min": 3842,
+      "max": 3846
+    },
+    "queries": {
+      "median": 1155,
+      "min": 1155,
+      "max": 1159
+    },
+    "bursts": {
+      "median": 1,
+      "min": 1,
+      "max": 1
+    },
+    "largestBurst": {
+      "median": 1155,
+      "min": 1155,
+      "max": 1159
+    },
+    "dbCalls": {
+      "median": 1095,
+      "min": 1089,
+      "max": 1097
+    },
+    "dbMeanMs": {
+      "median": 544.02,
+      "min": 542.93,
+      "max": 550.36
+    },
+    "hitPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "ranking-coalesce-down",
+    "requests": {
+      "median": 5001,
+      "min": 5001,
+      "max": 5001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 61.95,
+      "min": 60.72,
+      "max": 62.16
+    },
+    "p99": {
+      "median": 77.7,
+      "min": 74.79,
+      "max": 79.39
+    },
+    "max": {
+      "median": 108.86,
+      "min": 103.99,
+      "max": 122.19
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 788,
+      "min": 786,
+      "max": 804
+    },
+    "bursts": {
+      "median": 1,
+      "min": 1,
+      "max": 1
+    },
+    "largestBurst": {
+      "median": 788,
+      "min": 786,
+      "max": 804
+    },
+    "dbCalls": {
+      "median": 888,
+      "min": 884,
+      "max": 904
+    },
+    "dbMeanMs": {
+      "median": 59.91,
+      "min": 59.41,
+      "max": 59.94
+    },
+    "hitPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "list-off",
+    "requests": {
+      "median": 5001,
+      "min": 5001,
+      "max": 5001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 3.52,
+      "min": 3.26,
+      "max": 3.53
+    },
+    "p99": {
+      "median": 7.35,
+      "min": 6.12,
+      "max": 8.18
+    },
+    "max": {
+      "median": 51.87,
+      "min": 47.8,
+      "max": 61.75
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "bursts": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "largestBurst": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "dbCalls": {
+      "median": 5102,
+      "min": 5101,
+      "max": 5102
+    },
+    "dbMeanMs": {
+      "median": 0.05,
+      "min": 0.05,
+      "max": 0.06
+    },
+    "hitPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "list-on",
+    "requests": {
+      "median": 5000,
+      "min": 5000,
+      "max": 5001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 3.23,
+      "min": 3.13,
+      "max": 3.23
+    },
+    "p99": {
+      "median": 7.7,
+      "min": 6.54,
+      "max": 11.41
+    },
+    "max": {
+      "median": 50.55,
+      "min": 44.79,
+      "max": 52.61
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "bursts": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "largestBurst": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "dbCalls": {
+      "median": 130,
+      "min": 130,
+      "max": 131
+    },
+    "dbMeanMs": {
+      "median": 0.14,
+      "min": 0.12,
+      "max": 0.21
+    },
+    "hitPercent": {
+      "median": 97.45,
+      "min": 97.39,
+      "max": 97.45
+    }
+  },
+  {
+    "condition": "list-off-2000",
+    "requests": {
+      "median": 99435,
+      "min": 98160,
+      "max": 99595
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 40.23,
+      "min": 35.75,
+      "max": 42.42
+    },
+    "p99": {
+      "median": 92.05,
+      "min": 86.51,
+      "max": 100.02
+    },
+    "max": {
+      "median": 524.58,
+      "min": 343.35,
+      "max": 633.89
+    },
+    "dropped": {
+      "median": 558,
+      "min": 406,
+      "max": 1841
+    },
+    "queries": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "bursts": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "largestBurst": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "dbCalls": {
+      "median": 99536,
+      "min": 98261,
+      "max": 99696
+    },
+    "dbMeanMs": {
+      "median": 0.04,
+      "min": 0.04,
+      "max": 0.05
+    },
+    "hitPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  {
+    "condition": "list-on-2000",
+    "requests": {
+      "median": 100001,
+      "min": 100000,
+      "max": 100001
+    },
+    "failedPercent": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "p95": {
+      "median": 5.32,
+      "min": 4.11,
+      "max": 5.83
+    },
+    "p99": {
+      "median": 42.1,
+      "min": 39.4,
+      "max": 43.54
+    },
+    "max": {
+      "median": 197.54,
+      "min": 81.51,
+      "max": 232.12
+    },
+    "dropped": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "queries": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "bursts": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "largestBurst": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "dbCalls": {
+      "median": 133,
+      "min": 131,
+      "max": 138
+    },
+    "dbMeanMs": {
+      "median": 0.14,
+      "min": 0.12,
+      "max": 0.2
+    },
+    "hitPercent": {
+      "median": 99.84,
+      "min": 99.8,
+      "max": 99.85
+    }
+  }
+]

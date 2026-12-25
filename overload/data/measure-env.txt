@@ -1,0 +1,78 @@
+# 各回の間の、ほかのコンテナの CPU の合計と、ホストのほかの処理の合計の最大値
+discarded noretry-1 others_max=28% host_max=593% 09:18:24
+discarded noretry-1 others_max=0% host_max=594% 09:20:30
+discarded noretry-1 others_max=0% host_max=614% 09:22:26
+discarded noretry-1 others_max=109% host_max=642% 09:24:46
+discarded noretry-1 others_max=48% host_max=545% 09:26:28
+discarded noretry-1 others_max=39% host_max=550% 09:35:26
+discarded immediate-1 others_max=34% host_max=590% 09:37:24
+immediate-1 others_max=13% host_max=398% 09:40:00
+discarded backoff-1 others_max=22% host_max=526% 09:41:15
+backoff-1 others_max=24% host_max=432% 09:43:01
+limit-immediate-1 others_max=14% host_max=400% 09:44:24
+discarded limit-backoff-1 others_max=20% host_max=573% 09:45:34
+limit-backoff-1 others_max=12% host_max=426% 09:47:15
+noretry-2 others_max=8% host_max=372% 09:48:38
+immediate-2 others_max=8% host_max=449% 09:49:52
+discarded backoff-2 others_max=94% host_max=542% 09:51:08
+backoff-2 others_max=7% host_max=369% 09:52:53
+limit-immediate-2 others_max=8% host_max=168% 09:54:16
+limit-backoff-2 others_max=11% host_max=231% 09:55:27
+discarded noretry-3 others_max=101% host_max=255% 09:56:49
+discarded noretry-3 others_max=250% host_max=225% 10:00:11
+discarded noretry-3 others_max=107% host_max=213% 10:02:05
+noretry-3 others_max=12% host_max=264% 10:04:23
+immediate-3 others_max=0% host_max=445% 10:05:40
+discarded backoff-3 others_max=0% host_max=549% 10:07:44
+backoff-3 others_max=0% host_max=247% 10:09:55
+discarded limit-immediate-3 others_max=0% host_max=528% 10:11:17
+discarded limit-immediate-3 others_max=0% host_max=564% 10:14:02
+limit-immediate-3 others_max=0% host_max=379% 10:15:43
+limit-backoff-3 others_max=0% host_max=377% 10:16:52
+noretry-1 others_max=0% host_max=476% 10:21:45
+# 急増の半ばの、各コンテナの CPU
+== backoff-1
+overload-app-1 27.56%
+overload-db-1 99.42%
+== backoff-2
+overload-app-1 16.29%
+overload-db-1 99.61%
+== backoff-3
+overload-app-1 17.12%
+overload-db-1 99.48%
+== immediate-1
+overload-app-1 14.88%
+overload-db-1 98.89%
+== immediate-2
+overload-app-1 21.47%
+overload-db-1 97.92%
+== immediate-3
+overload-app-1 58.34%
+overload-db-1 92.96%
+== limit-backoff-1
+overload-app-1 8.36%
+overload-db-1 98.60%
+== limit-backoff-2
+overload-app-1 14.06%
+overload-db-1 100.42%
+== limit-backoff-3
+overload-app-1 14.11%
+overload-db-1 99.23%
+== limit-immediate-1
+overload-app-1 7.08%
+overload-db-1 99.41%
+== limit-immediate-2
+overload-app-1 12.13%
+overload-db-1 100.09%
+== limit-immediate-3
+overload-app-1 13.97%
+overload-db-1 100.04%
+== noretry-1
+overload-app-1 19.52%
+overload-db-1 98.61%
+== noretry-2
+overload-app-1 8.54%
+overload-db-1 99.37%
+== noretry-3
+overload-app-1 9.26%
+overload-db-1 100.15%

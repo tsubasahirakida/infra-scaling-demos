@@ -1,0 +1,15 @@
+== 遅れ2秒で read-after-write.ts を実行した直後
+replica  見えた 0/10  読み先 replica  読み取りの中央値 4ms
+primary  見えた 10/10  読み先 primary  読み取りの中央値 3ms
+sticky   見えた 10/10  読み先 primary  読み取りの中央値 3ms
+wait     見えた 10/10  読み先 replica  読み取りの中央値 2011ms
+   state   | sync_state |   replay_lag    | behind_bytes
+-----------+------------+-----------------+--------------
+ streaming | async      | 00:00:02.007818 |            0
+(1 row)
+
+== その後、書き込みをせずに60秒後
+   state   | sync_state |   replay_lag   | behind_bytes
+-----------+------------+----------------+--------------
+ streaming | async      | 00:00:00.00193 |            0
+(1 row)

@@ -1,0 +1,24 @@
+# 捨て方の経緯（%は1コア分が100%）
+# - 1回目の通し測定：ほかのコンテナが重なった回を捨てた（17回）
+# - 次：ほかのコンテナが動いていたら捨てた（6回）
+# - その後（13回）：ほかのコンテナの合計が30%超、またはホスト側が上限超なら捨てた
+#   ホスト側の上限（k6 と Docker の仮想マシンを除く）は、
+#   80%（一番大きい1プロセス）→250%（合計）→500%（合計）と2回緩めた
+#   理由：macOS の索引づくりが上限を超え続け、使える回がほとんど残らなかった
+# - 加えて、やり直しで止めた直後に終わっていた1回も捨てた。捨てた回は合わせて37回
+# - CPU の記録があるのは、採用した27回のうち下の13回だけ。記録を始める前の14回は記録がなく、
+#   ほかのコンテナが動いていないことだけを確かめた（グラフに使った回を含む）
+# 列：各回の間の、ほかのコンテナの CPU の合計と、ホストの CPU の合計の最大値
+list-off-2000-3 others_max=18% host_max=380%
+list-off-3 others_max=19% host_max=315%
+list-on-2 others_max=19% host_max=390%
+list-on-2000-2 others_max=18% host_max=389%
+list-on-2000-3 others_max=17% host_max=369%
+list-on-3 others_max=18% host_max=394%
+ranking-coalesce-3 others_max=17% host_max=377%
+ranking-coalesce-down-2 others_max=17% host_max=376%
+ranking-coalesce-down-3 others_max=18% host_max=324%
+ranking-off-3 others_max=17% host_max=383%
+ranking-on-3 others_max=16% host_max=375%
+ranking-on-down-2 others_max=15% host_max=382%
+ranking-on-down-3 others_max=18% host_max=345%

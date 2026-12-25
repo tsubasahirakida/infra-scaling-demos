@@ -1,0 +1,69 @@
+name: cache
+
+services:
+  db:
+    image: postgres:19.0
+    cpus: 1.0
+    cpuset: '0'
+    command:
+      - postgres
+      - -c
+      - max_parallel_workers_per_gather=0
+      - -c
+      - shared_buffers=256MB
+      - -c
+      - shared_preload_libraries=pg_stat_statements
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: shop # 手元のデモ専用
+      POSTGRES_DB: shop
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'shop']
+      interval: 2s
+      retries: 60
+
+  valkey:
+    image: valkey/valkey:9.2.2
+    cpus: 0.5
+    cpuset: '2'
+    # キャッシュ専用なので、ディスクには保存しない。メモリがいっぱいになったら、使われていないキーから消す
+    command:
+      - valkey-server
+      - --save
+      - ''
+      - --maxmemory
+      - 100mb
+      - --maxmemory-policy
+      - allkeys-lru
+    healthcheck:
+      test: ['CMD', 'valkey-cli', 'ping']
+      interval: 2s
+      retries: 30
+
+  app:
+    build: .
+    cpus: 0.5
+    cpuset: '1'
+    environment:
+      DATABASE_URL: postgres://shop:shop@db:5432/shop
+      VALKEY_URL: redis://valkey:6379
+      CACHE: ${CACHE:-coalesce}
+      LIST_CACHE: ${LIST_CACHE:-0}
+      TTL_MS: ${TTL_MS:-10000}
+    ports:
+      - '127.0.0.1:18080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+      valkey:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8080/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 30
